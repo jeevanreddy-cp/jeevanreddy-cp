@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+
 
 <div align="center">
 
@@ -112,6 +114,6 @@ I'm a Computer Science student passionate about software development, problem-so
 
 ### 💡 Keep Learning. Keep Building. Keep Growing.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+
 
 </div>
