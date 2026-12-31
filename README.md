@@ -49,17 +49,15 @@ I'm a Computer Science student passionate about software development, problem-so
 
 ---
 
-## 🤖 AI & Machine Learning Journey
+## 💻 Development Interests
 
-Currently exploring the world of Artificial Intelligence and Machine Learning.
-
-- Python for AI and ML.
-- NumPy and Pandas.
-- Data Analysis and Visualization.
-- Machine Learning Fundamentals.
-- Understanding ML Algorithms.
-- Exploring Deep Learning.
-
+- C++ and Java Programming.
+- Python Programming.
+- Data Structures and Algorithms.
+- Frontend and Backend Development.
+- Database Management (MySQL).
+- Building Projects and Exploring New Technologies.
+- Planning to explore Artificial Intelligence and Machine Learning.
 ---
 
 ## 📊 GitHub Statistics
