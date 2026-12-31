@@ -23,6 +23,7 @@
 I'm a Computer Science student passionate about software development, problem-solving, and AI/ML. I enjoy working with C++, Java, and Python, practising DSA, and exploring web development and emerging technologies.
 
 ---
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ## 🛠️ Languages, Technologies & Tools
 
@@ -47,6 +48,8 @@ I'm a Computer Science student passionate about software development, problem-so
 
 
 </div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ---
 
