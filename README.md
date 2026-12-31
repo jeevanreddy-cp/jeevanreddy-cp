@@ -62,19 +62,7 @@ I'm a Computer Science student passionate about software development, problem-so
 - Database Management (MySQL).
 - Building Projects and Exploring New Technologies.
 - Planning to explore Artificial Intelligence and Machine Learning.
----
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=jeevanreddy-cp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanreddy-cp&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 🔥 GitHub Streak
 
