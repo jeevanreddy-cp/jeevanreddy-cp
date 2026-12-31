@@ -46,9 +46,11 @@
 
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
 
+
 ### 🗄️ Databases & Development Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,eclipse&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,eclipse,idea,anaconda&theme=dark" />
+
 
 </div>
 
