@@ -43,6 +43,7 @@ I'm a Computer Science student passionate about software development, problem-so
 ### 🗄️ Databases & Development Tools
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,eclipse,idea,anaconda&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,oracle&theme=dark" />
 
 
 </div>
