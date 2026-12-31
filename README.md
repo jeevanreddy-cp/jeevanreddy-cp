@@ -19,14 +19,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student.
-- 💻 Interested in Software Development and Problem Solving.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Practising Data Structures and Algorithms.
-- 🌐 Interested in Full Stack and Backend Development.
-- 🐍 Learning Python for AI and ML.
-- 🚀 Building projects and exploring new technologies.
-- 🎯 Always learning, experimenting and improving.
+I'm a Computer Science student passionate about software development, problem-solving, and AI/ML. I enjoy working with C++, Java, and Python, practising DSA, and exploring web development and emerging technologies.
 
 ---
 
