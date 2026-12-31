@@ -82,11 +82,17 @@ I'm a Computer Science student passionate about software development, problem-so
 
 ---
 
-## 🐍 Contribution Graph
 
-<div align="center">
+## 🐍 Contribution Activity
 
-<img src="https://raw.githubusercontent.com/jeevanreddy-cp/jeevanreddy-cp/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/jeevanreddy-cp/jeevanreddy-cp/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
 
 </div>
 
