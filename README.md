@@ -83,6 +83,21 @@ I'm a Computer Science student passionate about software development, problem-so
 ---
 
 
+<h2 align="center">Let's connect!</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jeevan-reddy-4944553a8/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://stackoverflow.com/users/33411777/jeevan-reddy">
+    <img src="https://img.shields.io/badge/STACK%20OVERFLOW-F48024?style=for-the-badge&logo=stackoverflow&logoColor=white" />
+  </a>
+</p>
+
+
+
+
+
 ## 🐍 Contribution Activity
 
 <p align="center">
